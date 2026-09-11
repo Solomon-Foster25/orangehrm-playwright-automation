@@ -73,6 +73,7 @@ covering authentication, core HR workflows, and cross-browser reliability.
 | dashboard.spec.ts | Dashboard widgets          | 5          | Complete      |
 | pim.spec.ts    | Employee management           | 5          | Complete      |
 | admin.spec.ts  | User management & roles       | 5          | Complete      |
+| api.spec.ts    | Employee API                  | 8          | Complete      |
 | leave.spec.ts  | Leave management              | TBD        | Excluded  |
 
 ---
